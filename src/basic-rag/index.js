@@ -5,7 +5,7 @@ import { storeEmbeddings } from "./storeEmbedding.js";
 import dotenv from "dotenv";
 dotenv.config();
 
-const filePath = "./src/docs/afzal.txt";
+const filePath = "./src/docs/sam.txt";
 
 const data = await getDocs(filePath);
 

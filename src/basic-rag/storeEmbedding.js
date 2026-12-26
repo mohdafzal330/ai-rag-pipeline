@@ -9,7 +9,6 @@ const qdrantClient = new QdrantClient({
 });
 
 const { exists } = await qdrantClient.collectionExists("afzal_resume_collection");
-console.log(`Collection exists: ${exists}`);
 
 if (!exists) {
     await qdrantClient.createCollection("afzal_resume_collection", {
