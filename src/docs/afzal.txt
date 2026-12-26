@@ -1,0 +1,675 @@
+PAGE 1 — PROFESSIONAL SUMMARY AND PROFILE
+1. Personal and Professional Information
+Full Name: MD Afzal Khan (Mohammed Afzal Khan)
+
+Professional Designation: Senior Software Engineer / Full Stack Developer
+
+Total Experience: 7+ Years
+
+Email: mohdafzal330@gmail.com
+
+Mobile: +91-9842139786
+
+Location: Patna, India (also listed as Hyderabad in an earlier resume)
+
+LinkedIn: https://www.linkedin.com/in/mohammed-afzal-khan/
+
+GitHub: https://github.com/mohdafzal330
+
+Portfolio / Project: https://crafterhack.com/
+2. Professional Summary
+Mohammed Afzal Khan is a Full Stack Software Engineer with over seven years of experience in designing, developing, maintaining and optimizing enterprise-grade software applications.
+
+His professional experience spans multiple domains, including healthcare, financial technology, e-commerce, automotive services and enterprise software platforms.
+
+He has extensive experience working with Microsoft technologies, particularly C#, .NET Core, ASP.NET Core, Entity Framework and SQL Server. His frontend development experience includes React.js, React Native, TypeScript, JavaScript, Redux, Material UI and SCSS.
+
+He has worked with distributed application architectures, including microservices and micro-frontend architectures. His cloud experience includes Microsoft Azure and Amazon Web Services (AWS).
+
+His experience includes:
+- Designing and developing RESTful APIs.
+- Building enterprise backend services using .NET Core and C#.
+- Developing responsive frontend applications using React.
+- Building cross-platform mobile applications using React Native.
+- Designing relational database schemas and optimizing SQL queries.
+- Implementing microservices and micro-frontend architectures.
+- Developing secure authentication and authorization workflows.
+- Implementing role-based access control.
+- Integrating cloud services and CI/CD pipelines.
+- Improving application performance and scalability.
+- Working with containerization and cloud deployments.
+- Integrating Generative AI and AI-powered capabilities into applications.
+- Participating in Agile development and engineering collaboration.
+He has worked at Lyric India, British Petroleum projects through Talent Beacon, Amazon, Nagarro and Mindfire Solutions.
+
+At Amazon, he contributed to the Amazon Dash Cart platform and helped optimize infrastructure costs, achieving a reported 60% reduction in cloud infrastructure costs.
+
+At Lyric India, he has worked on Studio42, a multi-tenant healthcare platform built using microservices and micro-frontend architectures.
+
+He also developed CrafterHack, a coding interview preparation platform featuring coding challenges, live coding rooms, mock interviews, leaderboards and AI-powered interview capabilities.
+3. Core Technical Expertise
+Category	Technologies
+Backend	C#, .NET Core, .NET 8, ASP.NET Core
+Backend frameworks	Node.js, Express.js, NestJS
+Programming	C#, JavaScript, TypeScript, Python, Java
+Frontend	React.js, React Native
+State management	Redux
+UI frameworks	Material UI, Bootstrap
+Styling	CSS, SCSS
+Databases	SQL Server, MongoDB, DynamoDB
+ORM	Entity Framework, LINQ
+Cloud	Microsoft Azure, AWS
+Architecture	Microservices, Micro-Frontends
+DevOps	Docker, Azure DevOps, GitHub, Jenkins
+AI	OpenAI, Agentic AI, Microsoft Copilot, LangGraph
+Engineering	SOLID, TDD, Agile Scrum, Kanban
+PAGE 2 — PROFESSIONAL EXPERIENCE: LYRIC INDIA AND BRITISH PETROLEUM
+4. Senior Software Engineer II — Lyric India
+September 2025 – Present | Hyderabad, India
+
+Product: Studio42 — Healthcare Payer Platform
+
+Company: Lyric India
+Project Overview
+Studio42 is a multi-tenant healthcare enterprise platform designed to simplify and streamline workflows for healthcare providers and insurance companies.
+
+The platform follows a microservices architecture and is hosted on Microsoft Azure.
+
+The application supports enterprise healthcare workflows, including sourcing and change request management.
+
+The platform uses distributed backend services and frontend components to support different business capabilities.
+Responsibilities and Contributions
+Backend Development and API Engineering
+
+Designed and developed backend services using C# and .NET Core.
+
+Owned the end-to-end development of the Sourcing and Change Request (CR) modules.
+
+Responsibilities included:
+- Designing RESTful APIs.
+- Implementing business workflows.
+- Developing backend services.
+- Designing database models.
+- Implementing data access using Entity Framework.
+- Developing and optimizing SQL queries.
+- Maintaining consistency across application modules.
+Multi-Tenant Architecture
+
+Worked on the multi-tenant capabilities of Studio42.
+
+Integrated core platform services, including:
+- User Service for authentication and user profiles.
+- Organization Service for tenant management.
+- Authentication and authorization workflows.
+- Role-Based Access Control (RBAC).
+These integrations support secure access and organization-specific application workflows.
+
+Frontend Development
+
+Worked with frontend application components in the platform's micro-frontend architecture.
+
+Used React.js for frontend application development and integration with backend APIs.
+
+Artificial Intelligence Integration
+
+Leveraged modern AI capabilities to automate healthcare workflows and data extraction processes.
+
+Technologies and tools included:
+- Agentic AI.
+- Microsoft Copilot.
+- OpenAI.
+The objective was to improve workflow automation and processing speed.
+
+Cloud Infrastructure and DevOps
+
+Worked with Azure cloud infrastructure and containerized application deployments.
+
+Responsibilities included:
+- Managing CI/CD pipelines.
+- Working with cloud-hosted GitHub repositories.
+- Supporting deployments to Azure Kubernetes Service (AKS).
+- Working with Docker containers.
+- Monitoring application health and logs.
+Security and Observability
+
+Implemented secure application workflows and contributed to platform security.
+
+Key activities:
+- Implemented RBAC.
+- Worked on secure, multi-role workflows.
+- Integrated Azure Application Insights for observability and log monitoring.
+- Integrated Snyk to identify and resolve security vulnerabilities.
+- Defined Architecture Decision Records (ADRs).
+- Contributed to database schema design and architectural consistency.
+Technology Stack:
+
+C#, .NET Core, React.js, Entity Framework, SQL Server, Microsoft Azure, AKS, Docker, GitHub, Azure Application Insights, Snyk, OpenAI, Microsoft Copilot.
+5. Senior Software Engineer — British Petroleum (BP) / Talent Beacon
+October 2023 – May 2025 | Bengaluru, India
+
+Projects:
+1. Castrol Connect
+2. Technical Reference Model (TRM)
+Project A: Castrol Connect
+Project Overview
+Castrol Connect is an automotive service marketplace application.
+
+The platform provides functionality related to vehicle servicing and automotive service management. It is comparable in concept to automotive service marketplaces such as GoMechanic.
+
+The project involved developing and launching the CARAMA application as the Castrol Connect MVP for the Indian market.
+Responsibilities
+Mobile Application Development
+
+Developed and launched the CARAMA application using React Native and Redux.
+
+Integrated the mobile application with backend APIs developed using .NET Core.
+
+Frontend Engineering
+
+Worked on modernizing the application interface.
+
+Responsibilities included:
+- Revamping the existing application UI.
+- Developing responsive user interfaces.
+- Implementing new features for the India MVP.
+- Using TypeScript for application development.
+- Implementing styling using Material UI-related components and SCSS.
+- Improving the cross-platform user experience.
+Search Optimization
+
+Optimized user search functionality using debouncing algorithms.
+
+Worked on improving search responsiveness and reducing unnecessary search requests.
+
+Integrated Redis caching to improve data retrieval performance.
+
+Backend Integration
+
+Integrated frontend components with .NET Core backend APIs to support application workflows.
+
+Technology Stack:
+
+React Native, React, Redux, TypeScript, .NET Core, Redis, Material UI, SCSS.
+Project B: Technical Reference Model (TRM)
+Project Overview
+Technical Reference Model (TRM) is a centralized repository that manages the tools and technologies used across British Petroleum products.
+
+The application was developed using a microservices architecture and deployed on Microsoft Azure.
+
+It provides a centralized approach to managing technical references across different products and technology environments.
+Responsibilities
+- Developed new features for the TRM application.
+- Worked on frontend and backend application functionality.
+- Improved application responsiveness.
+- Optimized user search functionality.
+- Worked with Azure virtual machines.
+- Supported CI/CD pipelines and application deployments.
+- Participated in Agile Scrum ceremonies.
+- Collaborated with cross-functional engineering teams.
+Additional Engineering Contributions
+
+Participated in:
+- Daily stand-ups.
+- Sprint planning.
+- Sprint retrospectives.
+- Cross-functional technical discussions.
+- Feature development and delivery.
+Also conducted technical interviews and contributed to hiring decisions.
+
+Technology Stack:
+
+React.js, TypeScript, .NET Core, Azure, Redis, SQL Server, SCSS, CI/CD.
+PAGE 3 — PROFESSIONAL EXPERIENCE: AMAZON AND NAGARRO
+6. Software Development Engineer II — Amazon
+October 2022 – October 2023 | Bengaluru, India
+
+Project: Amazon Dash Cart
+Project Overview
+Amazon Dash Cart is a smart physical shopping cart designed to provide customers with a convenient shopping experience.
+
+The cart uses machine vision hardware to detect products placed inside it and enables seamless checkout experiences.
+
+The platform uses micro-frontend architecture and AWS cloud infrastructure.
+
+The system involves multiple software components that support shopping cart functionality, monitoring and production operations.
+Responsibilities and Contributions
+Monitoring Service Development
+
+Designed and developed a monitoring service for Amazon Dash Cart.
+
+Used Python and DevOps practices to support monitoring and operational requirements.
+
+The monitoring service contributed to identifying system issues and improving operational visibility.
+
+Root Cause Analysis (RCA) Tool
+
+Developed end-to-end features for the RCA tool.
+
+Worked on improving logging structures and application code organization.
+
+Applied:
+- Object-Oriented Programming principles.
+- SOLID principles.
+- Reusable software design practices.
+- Structured logging approaches.
+Improved logging code structure by approximately 80%, as reported in the resume.
+
+Cloud Infrastructure Optimization
+
+Worked on optimizing the existing system architecture.
+
+Migrated selected workloads to more efficient containerized infrastructure.
+
+This optimization helped reduce infrastructure and AWS cloud costs by approximately 60%.
+
+Scalability and Performance
+
+Worked on complex system components that experienced scaling challenges.
+
+Responsibilities included:
+- Investigating performance-related problems.
+- Handling complex application components.
+- Improving shared component implementations.
+- Collaborating with core engineering teams.
+- Supporting integration across distributed components.
+Engineering Excellence
+
+Contributed to Amazon's Engineering Excellence program.
+
+Worked with engineering teams to improve software quality, code maintainability and system reliability.
+Key Achievements
+1. Reduced AWS infrastructure costs by 60% through architecture and infrastructure optimization.
+2. Improved logging code structure by 80%.
+3. Delivered end-to-end RCA tool features.
+4. Developed a monitoring service for Amazon Dash Cart.
+5. Contributed to shared engineering components and scalability improvements.
+Technology Stack:
+
+Python, AWS, Microservices, Micro-Frontends, Docker/Containers, Object-Oriented Programming, SOLID Principles, DevOps.
+7. Senior Software Engineer — Nagarro Software Pvt. Ltd.
+June 2021 – September 2022 | Gurgaon, India
+
+Project: Enterprise FinTech Platform
+Project Overview
+Worked on a financial technology platform designed to manage financial transactions and track customer assets in real time.
+
+The platform followed a microservices architecture and was hosted on Microsoft Azure.
+
+The application supported financial workflows involving deposits, payments and transaction management.
+Responsibilities and Contributions
+Deposit and Payment Modules
+
+Designed and developed end-to-end Deposit and Payments modules using C#, .NET Core and SQL Server.
+
+These modules served more than 1,000 customers.
+
+Worked on business logic, backend services and data processing required for financial transactions.
+
+REST API Development
+
+Designed and implemented secure RESTful Web APIs.
+
+Developed API functionality for:
+- Deposit operations.
+- Payment processing.
+- Attachment downloads.
+- Payment distribution.
+- Financial workflow integration.
+Database Development
+
+Worked extensively with SQL Server.
+
+Responsibilities included:
+- Writing SQL queries.
+- Designing database interactions.
+- Optimizing database operations.
+- Implementing data access functionality.
+- Maintaining application data consistency.
+Code Optimization
+
+Refactored and optimized the existing codebase.
+
+Applied software engineering best practices and iterative development approaches.
+
+Improved the existing system codebase by approximately 25%, as reported in the resume.
+
+Team Collaboration and Mentoring
+
+Mentored junior developers and supported engineering team activities.
+
+Responsibilities included:
+- Reviewing pull requests.
+- Conducting code reviews.
+- Supporting change control.
+- Helping onboard new developers.
+- Collaborating within the Agile development team.
+Technology Stack:
+
+C#, .NET Core, ASP.NET Core, SQL Server, Entity Framework, LINQ, Microsoft Azure, REST APIs, Microservices.
+PAGE 4 — PROFESSIONAL EXPERIENCE: MINDFIRE AND PERSONAL PROJECTS
+8. Software Engineer — Mindfire Solutions
+May 2019 – June 2021 | Noida, India
+
+Project: Chiropractic Healthcare Application
+Project Overview
+Worked on a healthcare practice management application designed for chiropractic clinics.
+
+The application was used by healthcare providers and patients to manage healthcare-related operations.
+
+The system supported:
+- Appointment scheduling.
+- Patient management.
+- Billing.
+- Healthcare insurance claims.
+- Reporting.
+- Patient account management.
+The application followed a monolithic architecture and was deployed on Microsoft Azure.
+Responsibilities and Contributions
+Healthcare Application Development
+
+Developed healthcare application modules using ASP.NET and C#.
+
+Worked on backend business logic and application workflows.
+
+Healthcare Claims Processing
+
+Developed HIPAA-standard form processing tools to support automated healthcare claims generation.
+
+Worked on processing healthcare-related data and generating claims through application workflows.
+
+ETL and Database Development
+
+Developed data pipelines for processing large datasets.
+
+Worked extensively with SQL Server and complex stored procedures.
+
+Responsibilities included:
+- Writing complex SQL stored procedures.
+- Developing ETL workflows.
+- Processing large datasets.
+- Optimizing database operations.
+- Improving query performance.
+SFTP Integration
+
+Managed secure SFTP transfers with clearinghouses.
+
+The application handled more than 100 files per day through these transfer workflows.
+
+Patient Account Management
+
+Worked on patient account and statement generation modules.
+
+Implemented application functionality supporting patient-related financial and administrative workflows.
+
+Production Support
+
+Handled production issues and application errors.
+
+Responsibilities included:
+- Investigating live system errors.
+- Monitoring error logs.
+- Troubleshooting application issues.
+- Maintaining application stability.
+- Analyzing database and application-level problems.
+Technology Stack:
+
+ASP.NET, C#, SQL Server, Microsoft Azure, SFTP, ETL, Stored Procedures.
+9. Personal Project — CrafterHack
+June 2023 – November 2023 | Personal Project
+
+Project Website: https://crafterhack.com/
+
+Project Type: Coding Interview Preparation Platform
+Project Overview
+CrafterHack is a full-stack platform designed to help software developers prepare for technical interviews and improve their problem-solving skills.
+
+The platform provides coding practice, live coding environments, mock interviews, coding contests and leaderboards.
+
+It combines multiple learning and assessment features into a single platform.
+Main Features
+1. Data Structures and Algorithms Practice
+
+Provides a platform for developers to practice programming problems.
+
+Supports coding practice and structured problem-solving activities.
+
+2. Real-Time Coding Rooms
+
+Implemented real-time coding environments using WebSockets.
+
+The platform supports collaborative coding experiences.
+
+The real-time environment improved coding session engagement by approximately 40%, as reported in the resume.
+
+3. Mock Interviews
+
+Implemented an AI-powered mock interview feature.
+
+Integrated OpenAI APIs to provide automated interview feedback.
+
+The feature was designed to support technical interview preparation through AI-powered interactions.
+
+4. Coding Contests
+
+Developed coding challenge and contest-related functionality.
+
+The platform supports competitive coding activities and leaderboards.
+
+5. Weekly Coding Challenges
+
+Designed scheduled coding challenges.
+
+Implemented automated problem scheduling and user reminder notification workflows hosted on Azure.
+
+6. Leaderboards
+
+Developed leaderboard functionality to display coding performance and participation.
+
+7. Admin and Platform Management
+
+Developed platform functionality for managing coding problems and application features.
+Technology Stack
+Layer	Technologies
+Frontend	React.js
+Backend	Node.js, NestJS, Express.js
+Database	MongoDB
+Real-time communication	WebSockets
+AI integration	OpenAI API, LangGraph
+Cloud	Azure
+UI	Material UI
+Coding execution	Judge0
+Authentication	JWT
+Key Contributions
+- Built a full-stack coding preparation platform.
+- Developed real-time coding rooms.
+- Implemented WebSocket-based communication.
+- Integrated OpenAI APIs for AI-powered mock interviews.
+- Designed coding challenge scheduling.
+- Implemented automated notification workflows.
+- Developed leaderboards and coding-related features.
+PAGE 5 — TECHNICAL SKILLS AND ENGINEERING EXPERTISE
+10. Backend Development
+C# and .NET
+Professional experience developing enterprise applications using C# and the .NET ecosystem.
+
+Relevant technologies:
+- C#.
+- .NET Core.
+- .NET 8.
+- ASP.NET Core.
+- ASP.NET MVC.
+- Entity Framework.
+- LINQ.
+- RESTful Web APIs.
+Experience includes backend service development, business logic implementation, API design, database integration and enterprise application development.
+Node.js Ecosystem
+Experience with JavaScript-based backend development.
+
+Technologies include:
+- Node.js.
+- Express.js.
+- NestJS.
+These technologies have been used in full-stack application development and personal projects.
+Python
+Experience using Python for application development and monitoring-related services.
+
+Python was used in the Amazon Dash Cart monitoring service and is also included in the technical skills profile.
+11. Frontend Development
+React.js
+Experience developing frontend applications using React.js.
+
+Relevant areas include:
+- Component-based development.
+- REST API integration.
+- Application UI development.
+- Responsive interfaces.
+- Reusable components.
+- Frontend application architecture.
+React Native
+Used React Native to develop the CARAMA mobile application for the Castrol Connect MVP.
+
+Experience includes cross-platform mobile application development and Redux-based state management.
+JavaScript and TypeScript
+Experience with modern JavaScript and TypeScript for frontend and backend development.
+UI and Styling
+Technologies include:
+- Material UI.
+- Bootstrap.
+- CSS.
+- SCSS.
+- Redux.
+12. Database and Data Engineering
+SQL Server
+Professional experience with Microsoft SQL Server.
+
+Areas of experience include:
+- Database design.
+- SQL queries.
+- Stored procedures.
+- Database optimization.
+- Relational data management.
+- Backend data access.
+MongoDB
+Used in personal full-stack application development, including CrafterHack.
+DynamoDB
+Included in the technical skills profile and associated with AWS-oriented application development.
+Redis
+Used for caching and improving data retrieval performance in the Castrol Connect project.
+Other Database Technologies
+- Liquibase.
+- ETL processes.
+- Entity Framework.
+- LINQ.
+13. Cloud Computing and DevOps
+Microsoft Azure
+Professional experience with Azure-based enterprise applications.
+
+Technologies and services include:
+- Azure App Services.
+- Azure Kubernetes Service (AKS).
+- Azure Virtual Machines.
+- Azure Functions.
+- Azure Service Bus.
+- Azure Redis.
+- Azure CDN.
+- Azure Application Insights.
+- Docker containers.
+Amazon Web Services
+Worked with AWS infrastructure at Amazon.
+
+Experience includes cloud infrastructure optimization, monitoring and cost reduction.
+CI/CD and DevOps
+Experience with:
+- GitHub.
+- Azure DevOps.
+- TFS.
+- Bitbucket.
+- Jenkins.
+- Docker.
+- CI/CD pipelines.
+14. Software Architecture and Engineering
+Microservices Architecture
+Experience working on enterprise applications using microservices.
+
+Projects include:
+- Studio42 at Lyric India.
+- Technical Reference Model at British Petroleum.
+- Enterprise FinTech Platform at Nagarro.
+Micro-Frontend Architecture
+Experience with micro-frontend-based application development, including the Amazon Dash Cart platform and Studio42.
+Monolithic Architecture
+Worked on the monolithic healthcare practice management application at Mindfire Solutions.
+Software Engineering Practices
+- SOLID principles.
+- Object-Oriented Programming.
+- Test-Driven Development.
+- Unit Testing.
+- Agile Scrum.
+- Kanban.
+- Software Development Life Cycle.
+- Code Reviews.
+- Architecture Decision Records.
+- Secure Coding Practices.
+PAGE 6 — ARTIFICIAL INTELLIGENCE, ACHIEVEMENTS AND EDUCATION
+15. Artificial Intelligence and Emerging Technologies
+The professional profile includes experience integrating AI capabilities into enterprise applications and personal software projects.
+Generative AI
+Technologies and tools listed in the resume include:
+- OpenAI.
+- Microsoft Copilot.
+- GitHub Copilot.
+- Cursor AI.
+- Agentic AI.
+- LangGraph.
+- CrewAI.
+AI in Healthcare Applications
+At Lyric India, worked with Agentic AI, Microsoft Copilot and OpenAI to automate healthcare workflows and data extraction processes.
+
+These integrations were intended to improve processing speed and reduce manual workflow effort.
+AI in Developer Productivity
+Technical skills include the use of AI-assisted development tools such as GitHub Copilot and Cursor AI.
+AI in CrafterHack
+Integrated OpenAI APIs into the mock interview feature of CrafterHack.
+
+The feature provides automated feedback to support technical interview preparation.
+
+LangGraph is included in the project's technology stack.
+16. Key Professional Achievements
+Cloud Cost Optimization — Amazon
+Optimized infrastructure and system architecture, reducing AWS cloud infrastructure costs by approximately 60%.
+Logging Code Improvement — Amazon
+Improved logging code structure by approximately 80% using object-oriented design and SOLID principles.
+Codebase Optimization — Nagarro
+Refactored and optimized the existing codebase by approximately 25%.
+Real-Time Coding Engagement — CrafterHack
+Improved coding session engagement by approximately 40% through WebSocket-based real-time environments.
+Financial Platform Development — Nagarro
+Designed end-to-end Deposit and Payments modules serving more than 1,000 customers.
+Healthcare Data Transfers — Mindfire Solutions
+Worked on secure SFTP transfers involving more than 100 files per day.
+17. Competitive Programming and Problem Solving
+The resume lists substantial experience in competitive programming and algorithmic problem-solving.
+
+Problem Solving
+
+Solved more than 700 programming problems across:
+- LeetCode.
+- NADOS.
+Coding Competition Achievement
+
+Secured First Runner-Up position in the coding competition at EXORDIUM Fest, CAMPUS.
+
+Programming Contest Achievement
+
+Secured 9th Rank in the Codernity Programming Contest at Internity.
+
+These achievements demonstrate experience in algorithmic problem-solving and competitive programming.
+18. Education
+Bachelor of Technology (B.Tech) — Computer Science
+
+Institution: M.J.P. Rohilkhand University
+
+Duration: August 2015 – May 2019
+
+Specialization: Computer Science
+END OF PROFESSIONAL PROFILE
