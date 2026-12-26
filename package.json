@@ -1,0 +1,25 @@
+{
+  "name": "rag-project",
+  "version": "1.0.0",
+  "description": "This is a rag project for the first time I'm creating",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohdafzal330/basic-rag-app.git"
+  },
+  "keywords": [
+    "chane",
+    "chatpate",
+    "masaale",
+    "wale"
+  ],
+  "author": "Md Afzal Khan, SDE-3",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mohdafzal330/basic-rag-app/issues"
+  },
+  "homepage": "https://github.com/mohdafzal330/basic-rag-app#readme"
+}
