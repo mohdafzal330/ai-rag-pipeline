@@ -8,15 +8,16 @@ const STOP_WORDS = new Set([
 
 /**
  * Basic suffix-stripping stemmer (lightweight alternative to Porter Stemmer)
- * Helps match plurals and basic verb tenses (e.g., "running" -> "run", "cars" -> "car")
+ * Helps match plurals and basic verb tenses (e.g., "service" and "services" both become "servic")
  */
 function simpleStem(word) {
   if (word.length <= 3) return word;
   
   return word
     .replace(/(?:ies)$/, 'y')
-    .replace(/(?:es|s)$/, '')
-    .replace(/(?:ing|ed)$/, '');
+    .replace(/([^s])s$/, '$1')
+    .replace(/(?:ing|ed)$/, '')
+    .replace(/e$/, '');
 }
 
 /**
@@ -35,12 +36,12 @@ export function tokenize(text, options = {}) {
   if (!text || typeof text !== 'string') return [];
 
   // 1. Lowercase and normalize Unicode (e.g., splits accented characters)
-  // 2. Replace non-alphanumeric characters (keeping internal hyphens/apostrophes if needed, or stripping all)
+  // 2. Replace punctuation with spaces, but keep # and + so "C#" and "C++" survive
   const rawTokens = text
     .toLowerCase()
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '') // Remove diacritics/accents
-    .replace(/[^a-z0-9\s]/g, ' ')    // Replace punctuation with spaces
+    .replace(/[^a-z0-9#+\s]/g, ' ')
     .trim()
     .split(/\s+/);                   // Split on one or more whitespace characters
 
