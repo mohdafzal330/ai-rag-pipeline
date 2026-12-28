@@ -14,7 +14,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mohdafzal330/basic-rag-app.git"
+    "url": "git+https://github.com/mohdafzal330/ai-rag-pipeline.git"
   },
   "keywords": [
     "chane",
@@ -25,9 +25,9 @@
   "author": "Md Afzal Khan, SDE-3",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/mohdafzal330/basic-rag-app/issues"
+    "url": "https://github.com/mohdafzal330/ai-rag-pipeline/issues"
   },
-  "homepage": "https://github.com/mohdafzal330/basic-rag-app#readme",
+  "homepage": "https://github.com/mohdafzal330/ai-rag-pipeline#readme",
   "type": "module",
   "dependencies": {
     "@qdrant/js-client-rest": "^1.21.0",
