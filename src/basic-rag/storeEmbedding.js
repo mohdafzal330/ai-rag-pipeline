@@ -8,10 +8,10 @@ const qdrantClient = new QdrantClient({
     apiKey: process.env.QDRANT_API_KEY,
 });
 
-const { exists } = await qdrantClient.collectionExists("afzal_resume_collection");
+const { exists } = await qdrantClient.collectionExists("rag_documents");
 
 if (!exists) {
-    await qdrantClient.createCollection("afzal_resume_collection", {
+    await qdrantClient.createCollection("rag_documents", {
         vectors: {
             size: 1536, // Specify the size of the embedding vectors
             distance: "Cosine", // Specify the distance metric (e.g., "Cosine", "Euclidean", etc.)
@@ -26,12 +26,12 @@ export const storeEmbeddings = async (chunks, embeddings, filePath) => {
             vector: embeddings[index], // Corresponding embedding vector
             payload: {
                 text: chunk, // Store the original chunk text as payload
-                source: filePath, // Store the source file path as payload
+                filePath, // Store the source file path as payload
                 paragraphIndex : index, // Store the paragraph index as payload
             },
         }));
 
-        return await qdrantClient.upsert("afzal_resume_collection", {
+        return await qdrantClient.upsert("rag_documents", {
             points: points,
         });
         
